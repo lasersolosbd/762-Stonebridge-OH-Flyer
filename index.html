@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
-<title>762 Stonebridge Drive — Open House</title>
+<title>762 Stonebridge Drive — Just Sold</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,300;1,9..144,400;1,9..144,600&family=DM+Sans:wght@300;400;500;600&display=swap');
 
@@ -229,47 +229,12 @@ body {
 .footer-compliance p { font-size:6.5px; color:rgba(26,39,68,0.33); letter-spacing:0.04em; line-height:1.5; }
 </style>
 
-<script>
-function getNextTwoSaturdays() {
-  const now = new Date();
-  const day = now.getDay();
-  const hour = now.getHours();
-  const minutes = now.getMinutes();
-  let daysUntilFirst;
-  if (day === 6) {
-    const pastOpenHouse = hour > 15 || (hour === 15 && minutes > 0);
-    daysUntilFirst = pastOpenHouse ? 7 : 0;
-  } else {
-    daysUntilFirst = (6 - day + 7) % 7 || 7;
-  }
-  const first = new Date(now);
-  first.setDate(now.getDate() + daysUntilFirst);
-  first.setHours(0,0,0,0);
-  let second = new Date(first);
-  second.setDate(first.getDate() + 7);
-
-  // Skip July 4th — no open house on the holiday
-  if (second.getMonth() === 6 && second.getDate() === 4) {
-    second.setDate(second.getDate() + 7);
-  }
-
-  return [first, second];
-}
-const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
-document.addEventListener('DOMContentLoaded', function() {
-  const [s1, s2] = getNextTwoSaturdays();
-  document.getElementById('date1-month').textContent = MONTHS[s1.getMonth()].toUpperCase() + ' ' + s1.getFullYear();
-  document.getElementById('date1-day').textContent = s1.getDate();
-  document.getElementById('date2-day').textContent = s2.getDate();
-  document.getElementById('date2-month').textContent = MONTHS[s2.getMonth()].toUpperCase();
-});
-</script>
 </head>
 <body>
 <div class="flyer">
 
   <div class="ribbon-wrap">
-    <div class="ribbon">Call for a<br/>private showing!</div>
+    <div class="ribbon">Thinking<br/>of selling?</div>
   </div>
 
   <div class="agent-band">
@@ -292,7 +257,7 @@ document.addEventListener('DOMContentLoaded', function() {
     <div class="hero-address-bar">
       <div class="dot"></div>
       <div class="hero-address-text">762 Stonebridge Drive &middot; Longmont, CO 80503</div>
-      <div class="hero-address-price">$460,000</div>
+      <div class="hero-address-price">SOLD</div>
     </div>
   </div>
   <div class="hero-bar"></div>
@@ -302,31 +267,23 @@ document.addEventListener('DOMContentLoaded', function() {
       <div class="eyebrow-line"></div>
       <span class="eyebrow-text">Parkes at Stonebridge</span>
     </div>
-    <h1 class="main-headline"><em>Open House</em></h1>
-    <p class="sub-headline">Come see what your neighbors have been raving about &mdash; no appointment necessary.</p>
+    <h1 class="main-headline"><em>Just Sold</em></h1>
+    <p class="sub-headline">Wondering what your house in the Parkes could sell for? Call me for a no-obligation house valuation.</p>
   </div>
 
   <div class="dates-section">
 
-    <!-- CARD 1: This Saturday + next. Fixed height locks size. -->
+    <!-- CARD 1: Sold. Fixed height locks size. -->
     <div class="date-card featured">
       <div class="date-card-top">
-        <div class="date-month" id="date1-month">JUNE 2026</div>
-        <div class="date-day" id="date1-day">7</div>
-        <div class="date-dow">Saturday</div>
-        <div class="c1-divider"></div>
-        <div class="c1-next-row">
-          <div class="c1-next-day" id="date2-day">14</div>
-          <div class="c1-next-label">
-            <span id="date2-month">JUNE</span>
-            <span>Next Open House</span>
-          </div>
-        </div>
+        <div class="date-month">OCTOBER 2026</div>
+        <div class="date-day">Sold</div>
+        <div class="date-dow">Parkes at Stonebridge</div>
       </div>
       <div class="date-card-body">
-        <div class="date-badge">This Saturday</div>
-        <div class="date-time">1:00 PM &ndash; 3:00 PM</div>
-        <div class="date-label">All welcome &middot; No appointment needed</div>
+        <div class="date-badge">Just Sold</div>
+        <div class="date-time">762 Stonebridge Dr</div>
+        <div class="date-label">Listed &amp; sold by Mark Solomon</div>
       </div>
     </div>
 
@@ -360,9 +317,9 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="anytime-text">Any<br/>Time</div>
       </div>
       <div class="date-card-body">
-        <div class="date-badge appt-badge">Private Showing</div>
-        <div class="date-time">By Appointment</div>
-        <div class="date-label">Call Mark &mdash; we&rsquo;ll make<br/>it work for your schedule.</div>
+        <div class="date-badge appt-badge">House Valuation</div>
+        <div class="date-time">No Obligation</div>
+        <div class="date-label">Call Mark &mdash; find out what<br/>your house could sell for.</div>
       </div>
     </div>
 
@@ -385,13 +342,13 @@ document.addEventListener('DOMContentLoaded', function() {
         <span class="spec-chip">2-Car Garage</span>
         <span class="spec-chip">Built 2019</span>
       </div>
-      <div class="desc-text">Step outside your front door and you&rsquo;re not staring at a parking lot or your neighbor&rsquo;s fence &mdash; you&rsquo;re stepping directly into one of Longmont&rsquo;s most thoughtfully designed community parks. Morning coffee out here hits differently when there&rsquo;s actual grass, actual trees, and actual quiet.<br/><br/>Inside, the living room opens up around you &mdash; open concept, natural light, and a fireplace for a Friday night in. And then there&rsquo;s the kitchen &mdash; open, flowing, the center of things. Head upstairs to the primary suite, or set up at the top of the stairs in the extra space &mdash; a proper spot that makes working from home feel like something you designed on purpose.<br/><br/>Boulder is twenty minutes down the Diagonal. You already know if this is your place. Come see it anyway &mdash; just to be sure.</div>
+      <div class="desc-text">Step outside your front door and you&rsquo;re not staring at a parking lot or your neighbor&rsquo;s fence &mdash; you&rsquo;re stepping directly into one of Longmont&rsquo;s most thoughtfully designed community parks. Morning coffee out here hits differently when there&rsquo;s actual grass, actual trees, and actual quiet.<br/><br/>Inside, the living room opens up around you &mdash; open concept, natural light, and a fireplace for a Friday night in. And then there&rsquo;s the kitchen &mdash; open, flowing, the center of things. Head upstairs to the primary suite, or set up at the top of the stairs in the extra space &mdash; a proper spot that makes working from home feel like something you designed on purpose.<br/><br/>Boulder is twenty minutes down the Diagonal. This one found its new owners. Yours could be next.</div>
       <div class="qr-block">
         <img src="https://raw.githubusercontent.com/lasersolosbd/762-Stonebridge-OH-Flyer/main/listing-qr.png" alt="QR code"/>
         <div class="qr-text">
-          <div class="qr-label">Scan for full listing &amp; photos</div>
+          <div class="qr-label">Scan for photos &amp; details</div>
           <div class="qr-url">762stonebridge.solomonhomeservices.com</div>
-          <div class="qr-sub">Photos &middot; AI agent &middot; Open house info</div>
+          <div class="qr-sub">Photos &middot; AI agent &middot; Sold</div>
           <div class="qr-cta">Scan me</div>
         </div>
       </div>
